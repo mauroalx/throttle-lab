@@ -57,9 +57,9 @@ The experimental protocol was reviewed and amended before data collection. Key a
 
 ## Data integrity notes
 
-- Rep 1 kernel metrics for scenarios B, C, D, F are empty (0 bytes) due to a race condition in the initial metric collection script. Vegeta data from these runs remains valid.
-- Scenarios A, B, F have 1 repetition; C and D have 3.
-- Load generator was restarted between transition phases (~9s gap).
+- Rep 1 kernel metrics for scenarios A, B, C, D, F are empty (0 bytes) due to a race condition in the initial metric collection script. Vegeta data from these runs remains valid.
+- All steady-state scenarios (A, B, C, D, F) have 3 repetitions. Burst (E) and transition experiments have 1 run each.
+- An earlier transition run (v1) restarted the load generator between phases (~8.85s gap). The continuous transition (v2, reported in the article) kept the load generator running throughout.
 
 ## License
 
