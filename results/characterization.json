@@ -1,0 +1,16 @@
+{
+    "work_n": 5000000,
+    "per_request_ms": 3.535,
+    "max_rps": 263.78,
+    "campaign_rate": 200,
+    "cpu_demand_pct": 70.7,
+    "vm": "KVM 32 vCPUs (Xeon E5-2698 v4 emulated)",
+    "kernel": "6.12.107+deb13-amd64",
+    "quotas": {
+        "A": "max (no limit)",
+        "B": "90000 100000 (90%)",
+        "C": "75000 100000 (75%)",
+        "D": "42000 100000 (42%)",
+        "F": "90000 100000 (corrected)"
+    }
+}

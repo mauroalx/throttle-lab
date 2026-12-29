@@ -1,0 +1,44 @@
+Linux master-olt-52 6.12.107+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.107-1 (2026-08-29) x86_64 GNU/Linux
+Arquitetura:                               x86_64
+Modo(s) operacional da CPU:                32-bit, 64-bit
+Tamanhos de endereço:                      46 bits physical, 48 bits virtual
+Ordem dos bytes:                           Little Endian
+CPU(s):                                    32
+Lista de CPU(s) on-line:                   0-31
+ID de fornecedor:                          GenuineIntel
+Nome do modelo:                            Intel(R) Xeon(R) CPU E5-2698 v4 @ 2.20GHz
+Família da CPU:                            6
+Modelo:                                    79
+Thread(s) per núcleo:                      1
+Núcleo(s) por soquete:                     16
+Soquete(s):                                2
+Step:                                      1
+BogoMIPS:                                  4394,90
+Opções:                                    fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat vnmi umip md_clear flush_l1d arch_capabilities
+Virtualização:                             VT-x
+Fabricante do hipervisor:                  KVM
+Tipo de virtualização:                     completo
+cache de L1d:                              1 MiB (32 instâncias)
+cache de L1i:                              1 MiB (32 instâncias)
+cache de L2:                               128 MiB (32 instâncias)
+cache de L3:                               32 MiB (2 instâncias)
+Nó(s) de NUMA:                             2
+CPU(s) de nó0 NUMA:                        0-15
+CPU(s) de nó1 NUMA:                        16-31
+Vulnerabilidade Gather data sampling:      Not affected
+Vulnerabilidade Indirect target selection: Not affected
+Vulnerabilidade Itlb multihit:             Not affected
+Vulnerabilidade L1tf:                      Mitigation; PTE Inversion; VMX flush not necessary, SMT disabled
+Vulnerabilidade Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerabilidade Meltdown:                  Mitigation; PTI
+Vulnerabilidade Mmio stale data:           Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerabilidade Reg file data sampling:    Not affected
+Vulnerabilidade Retbleed:                  Not affected
+Vulnerabilidade Spec rstack overflow:      Not affected
+Vulnerabilidade Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerabilidade Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerabilidade Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Retpoline
+Vulnerabilidade Srbds:                     Not affected
+Vulnerabilidade Tsa:                       Not affected
+Vulnerabilidade Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerabilidade Vmscape:                   Not affected
